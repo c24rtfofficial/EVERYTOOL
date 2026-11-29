@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffffff">
+<title>EVERYTOOL — Everyday Smart Tools</title>
+<style>
+:root{--bg:#f5f7fb;--surface:#fff;--text:#172033;--muted:#687386;--line:#e6eaf0;--brand:#167a55;--brand2:#e8f5ef;--shadow:0 8px 28px rgba(25,40,65,.07);--radius:18px}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer}.app{max-width:1180px;margin:auto;padding:22px}.top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:24px}.brand{display:flex;align-items:center;gap:11px}.logo{width:44px;height:44px;border-radius:14px;background:var(--brand);color:white;display:grid;place-items:center;font-weight:900;font-size:20px;box-shadow:0 6px 15px #167a5533}.brand h1{font-size:21px;letter-spacing:.5px;margin:0}.brand p{margin:2px 0 0;color:var(--muted);font-size:12px}.top-actions{display:flex;gap:8px}.btn,.tab,.iconbtn{border:1px solid var(--line);background:white;color:var(--text);border-radius:11px;padding:10px 14px;font-weight:650}.btn.primary{background:var(--brand);color:#fff;border-color:var(--brand)}.btn:hover,.tab:hover{border-color:var(--brand)}.hero{background:linear-gradient(115deg,#fff 15%,#eef8f3);border:1px solid #dcefe5;border-radius:24px;padding:28px;margin-bottom:20px;display:flex;align-items:center;justify-content:space-between;gap:20px}.hero h2{font-size:clamp(24px,4vw,36px);margin:0 0 8px}.hero p{margin:0;color:var(--muted);max-width:600px;line-height:1.6}.hero-badge{background:white;border:1px solid #dcefe5;color:var(--brand);padding:12px 16px;border-radius:14px;font-weight:750;white-space:nowrap}.searchrow{display:flex;gap:10px;margin:18px 0}.search{flex:1;border:1px solid var(--line);background:white;border-radius:13px;padding:13px 15px;outline:none}.search:focus,input:focus,textarea:focus,select:focus{border-color:var(--brand)!important;box-shadow:0 0 0 3px #167a5518;outline:none}.tabs{display:flex;gap:8px;overflow:auto;padding:2px 0 14px}.tab{white-space:nowrap;padding:9px 13px;color:var(--muted)}.tab.active{background:var(--brand2);border-color:#c7e7d7;color:var(--brand)}.sectionhead{display:flex;align-items:end;justify-content:space-between;margin:12px 0}.sectionhead h3{margin:0;font-size:19px}.sectionhead span{color:var(--muted);font-size:13px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.toolcard{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px;text-align:left;box-shadow:0 2px 8px #1b2b4505;transition:.18s;min-height:130px}.toolcard:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:#b8ddca}.toolicon{width:40px;height:40px;border-radius:12px;background:var(--brand2);display:grid;place-items:center;font-size:20px;margin-bottom:12px}.toolcard strong{display:block;font-size:15px}.toolcard small{display:block;color:var(--muted);margin-top:5px;line-height:1.4}.panel{background:white;border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:var(--shadow);margin-top:18px}.panelhead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:16px}.panelhead h3{margin:0;font-size:20px}.close{border:0;background:#f1f3f6;border-radius:10px;padding:8px 11px}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}.field label{font-size:13px;color:var(--muted);font-weight:650}input,textarea,select{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:11px;background:white;color:var(--text)}textarea{min-height:120px;resize:vertical}.actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}.result{background:var(--brand2);color:#145d42;padding:13px 15px;border-radius:12px;margin-top:13px;font-weight:700;line-height:1.5;white-space:pre-wrap}.muted{color:var(--muted);font-size:13px}.list{display:grid;gap:8px;margin-top:12px}.listitem{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 12px;border:1px solid var(--line);border-radius:12px}.listitem.done .itemtext{text-decoration:line-through;color:#9aa3af}.itemleft{display:flex;gap:9px;align-items:center;min-width:0}.itemtext{overflow-wrap:anywhere}.danger{color:#b42318}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0}.stat{background:#f8fafc;border:1px solid var(--line);padding:13px;border-radius:13px}.stat small{color:var(--muted);display:block}.stat strong{font-size:20px;display:block;margin-top:4px}.footer{text-align:center;color:var(--muted);font-size:12px;padding:28px 0 12px}.hidden{display:none!important}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{align-items:flex-start;flex-direction:column}.hero-badge{white-space:normal}}
+@media(max-width:520px){.app{padding:14px}.top{align-items:flex-start}.brand h1{font-size:18px}.top-actions .btn{padding:9px;font-size:12px}.grid{grid-template-columns:1fr 1fr;gap:9px}.toolcard{padding:13px;min-height:125px}.toolcard strong{font-size:13px}.toolcard small{font-size:11px}.fields{grid-template-columns:1fr}.field.full{grid-column:auto}.panel{padding:16px}.hero{padding:21px}.stats{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<div class="app">
+<header class="top">
+ <div class="brand"><div class="logo">E</div><div><h1>EVERYTOOL</h1><p>Everyday Smart Tools · প্রতিদিনের স্মার্ট সমাধান</p></div></div>
+ <div class="top-actions"><button class="btn" id="langBtn">বাংলা / EN</button><button class="btn" id="homeBtn">⌂ Home</button></div>
+</header>
+<section class="hero"><div><h2>সব দরকারি Tools, এক জায়গায়।</h2><p>হিসাব, পরিকল্পনা, লেখা ও দৈনন্দিন কাজ সহজ করুন। আপনার ব্যক্তিগত তথ্য এই ব্রাউজারেই সংরক্ষিত থাকবে।</p></div><div class="hero-badge">✓ Free · Fast · Mobile Friendly</div></section>
+<div class="searchrow"><input id="search" class="search" placeholder="🔎 Tool খুঁজুন... / Search tools"></div>
+<nav class="tabs" id="tabs">
+ <button class="tab active" data-cat="all">সব / All</button><button class="tab" data-cat="calc">হিসাব / Calculate</button><button class="tab" data-cat="money">টাকা / Money</button><button class="tab" data-cat="productivity">পরিকল্পনা / Plan</button><button class="tab" data-cat="text">লেখা / Text</button><button class="tab" data-cat="utility">অন্যান্য / Utility</button>
+</nav>
+<div class="sectionhead"><h3 id="listTitle">জনপ্রিয় Tools</h3><span id="toolCount">১৫টি Tools</span></div>
+<div class="grid" id="toolGrid"></div>
+<section class="panel hidden" id="workspace">
+ <div class="panelhead"><h3 id="panelTitle">Tool</h3><button class="close" id="closePanel">✕ বন্ধ</button></div>
+ <div id="panelBody"></div>
+</section>
+<footer class="footer">EVERYTOOL © 2026 · Your data stays in this browser · আপনার তথ্য এই ব্রাউজারেই থাকে</footer>
+</div>
+<script>
+const $=s=>document.querySelector(s), esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const tools=[
+{id:'calculator',cat:'calc',icon:'🧮',name:'সাধারণ ক্যালকুলেটর',en:'Basic Calculator',desc:'দ্রুত যোগ, বিয়োগ, গুণ ও ভাগ',key:'calculator math',fields:'calc'},
+{id:'age',cat:'calc',icon:'🎂',name:'বয়স ক্যালকুলেটর',en:'Age Calculator',desc:'জন্মতারিখ থেকে সঠিক বয়স বের করুন',key:'age birthday',fields:'age'},
+{id:'bmi',cat:'calc',icon:'⚖️',name:'BMI ক্যালকুলেটর',en:'BMI Calculator',desc:'উচ্চতা ও ওজন দিয়ে BMI হিসাব',key:'bmi weight height',fields:'bmi'},
+{id:'percentage',cat:'calc',icon:'％',name:'শতকরা হিসাব',en:'Percentage Calculator',desc:'শতকরা, নম্বর ও পরিবর্তন হিসাব',key:'percent marks',fields:'percent'},
+{id:'discount',cat:'money',icon:'🏷️',name:'ডিসকাউন্ট ক্যালকুলেটর',en:'Discount Calculator',desc:'ছাড়ের পর চূড়ান্ত দাম জানুন',key:'discount price sale',fields:'discount'},
+{id:'budget',cat:'money',icon:'💰',name:'দৈনিক খরচ ট্র্যাকার',en:'Expense Tracker',desc:'আয়-ব্যয় লিখুন, মোট হিসাব দেখুন',key:'expense income budget money',fields:'budget'},
+{id:'loan',cat:'money',icon:'🏦',name:'লোন ক্যালকুলেটর',en:'Loan Calculator',desc:'মাসিক কিস্তি ও মোট সুদ হিসাব',key:'loan emi interest',fields:'loan'},
+{id:'todo',cat:'productivity',icon:'✅',name:'To-Do List',en:'To-Do List',desc:'কাজের তালিকা তৈরি ও সংরক্ষণ করুন',key:'task todo list',fields:'todo'},
+{id:'notes',cat:'productivity',icon:'📝',name:'দ্রুত নোট',en:'Quick Notes',desc:'গুরুত্বপূর্ণ নোট লিখে রাখুন',key:'notes memo',fields:'notes'},
+{id:'timer',cat:'productivity',icon:'⏱️',name:'স্টপওয়াচ ও টাইমার',en:'Stopwatch & Timer',desc:'সময় মাপুন ও কাউন্টডাউন চালান',key:'timer stopwatch',fields:'timer'},
+{id:'word',cat:'text',icon:'🔤',name:'Word Counter',en:'Word Counter',desc:'শব্দ, অক্ষর ও বাক্য গণনা করুন',key:'word character count text',fields:'word'},
+{id:'case',cat:'text',icon:'Aa',name:'Text Case Converter',en:'Text Case Converter',desc:'UPPERCASE, lowercase ও Title Case',key:'case converter text',fields:'case'},
+{id:'password',cat:'utility',icon:'🔐',name:'পাসওয়ার্ড জেনারেটর',en:'Password Generator',desc:'শক্তিশালী র‍্যান্ডম পাসওয়ার্ড তৈরি',key:'password secure random',fields:'password'},
+{id:'unit',cat:'utility',icon:'📏',name:'Unit Converter',en:'Unit Converter',desc:'দৈর্ঘ্য, ওজন ও তাপমাত্রা রূপান্তর',key:'unit convert kg cm celsius',fields:'unit'},
+{id:'date',cat:'utility',icon:'📅',name:'তারিখের ব্যবধান',en:'Date Difference',desc:'দুই তারিখের মধ্যে দিনের হিসাব',key:'date days difference',fields:'date'}
+];
+let category='all', lang='bn';
+function render(){let q=$('#search').value.toLowerCase();let arr=tools.filter(t=>(category==='all'||t.cat===category)&&[t.name,t.en,t.desc,t.key].join(' ').toLowerCase().includes(q));$('#toolGrid').innerHTML=arr.map(t=>`<button class="toolcard" data-id="${t.id}"><span class="toolicon">${t.icon}</span><strong>${t.name}</strong><small>${t.desc}</small></button>`).join('');$('#toolCount').textContent=arr.length+'টি Tools';}
+$('#tabs').addEventListener('click',e=>{let b=e.target.closest('[data-cat]');if(!b)return;category=b.dataset.cat;document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x===b));render()});$('#search').addEventListener('input',render);
+$('#toolGrid').addEventListener('click',e=>{let b=e.target.closest('[data-id]');if(b)openTool(b.dataset.id)});
+$('#closePanel').onclick=()=>$('#workspace').classList.add('hidden');$('#homeBtn').onclick=()=>{category='all';$('#search').value='';document.querySelector('[data-cat="all"]').click();$('#workspace').classList.add('hidden');window.scrollTo({top:0,behavior:'smooth'})};
+$('#langBtn').onclick=()=>{lang=lang==='bn'?'en':'bn';$('#langBtn').textContent=lang==='bn'?'বাংলা / EN':'EN / বাংলা';};
+const load=(k,d)=>{try{return JSON.parse(localStorage.getItem('everytool_'+k))??d}catch{return d}},save=(k,v)=>localStorage.setItem('everytool_'+k,JSON.stringify(v));
+function field(label,id,type='number',placeholder=''){return `<div class="field"><label>${label}</label><input id="${id}" type="${type}" placeholder="${placeholder}"></div>`}
+function action(label,fn='runTool()'){return `<div class="actions"><button class="btn primary" onclick="${fn}">${label}</button></div>`}
+function openTool(id){let t=tools.find(x=>x.id===id);$('#workspace').classList.remove('hidden');$('#panelTitle').textContent=t.icon+' '+t.name;let body='';
+switch(id){
+case'calculator':body=`<div class="field"><label>হিসাব লিখুন (যেমন: 125 + 25 * 2)</label><input id="expression" placeholder="125 + 25 * 2"></div>${action('হিসাব করুন')}<div id="result"></div><p class="muted">সমর্থিত: + − * / % এবং বন্ধনী।</p>`;break;
+case'age':body=`<div class="fields">${field('জন্মতারিখ','birth','date')}</div>${action('বয়স বের করুন')}<div id="result"></div>`;break;
+case'bmi':body=`<div class="fields">${field('ওজন (কেজি)','weight')}${field('উচ্চতা (সেমি)','height')}</div>${action('BMI হিসাব করুন')}<div id="result"></div><p class="muted">BMI একটি সাধারণ screening measure; এটি রোগ নির্ণয় নয়।</p>`;break;
+case'percentage':body=`<div class="fields">${field('প্রাপ্ত নম্বর / Value','part')}${field('মোট নম্বর / Total','whole')}</div>${action('শতকরা বের করুন')}<div id="result"></div>`;break;
+case'discount':body=`<div class="fields">${field('মূল দাম (৳)','price')}${field('ছাড় (%)','rate')}</div>${action('চূড়ান্ত দাম বের করুন')}<div id="result"></div>`;break;
+case'budget':body=`<div class="stats"><div class="stat"><small>মোট আয়</small><strong id="incomeTotal">৳0</strong></div><div class="stat"><small>মোট ব্যয়</small><strong id="expenseTotal">৳0</strong></div><div class="stat"><small>ব্যালেন্স</small><strong id="balance">৳0</strong></div></div><div class="fields">${field('বিবরণ','memo','text','যেমন: খাবার / Salary')}${field('টাকার পরিমাণ (৳)','amount') }<div class="field"><label>ধরন</label><select id="kind"><option value="expense">খরচ / Expense</option><option value="income">আয় / Income</option></select></div></div><div class="actions"><button class="btn primary" onclick="addTransaction()">যোগ করুন</button></div><div id="transactions" class="list"></div>`;break;
+case'loan':body=`<div class="fields">${field('লোনের পরিমাণ (৳)','principal')}${field('বার্ষিক সুদ (%)','interest')}${field('মেয়াদ (বছর)','years')}</div>${action('কিস্তি হিসাব করুন')}<div id="result"></div>`;break;
+case'todo':body=`<div class="fields"><div class="field full"><label>নতুন কাজ</label><input id="task" placeholder="আজকের কাজ লিখুন..."></div></div><div class="actions"><button class="btn primary" onclick="addTask()">কাজ যোগ করুন</button></div><div id="tasks" class="list"></div>`;break;
+case'notes':body=`<div class="field"><label>আপনার নোট</label><textarea id="noteText" placeholder="এখানে লিখুন...">${esc(load('notes',''))}</textarea></div><div class="actions"><button class="btn primary" onclick="saveNote()">নোট সংরক্ষণ</button><button class="btn" onclick="clearNote()">মুছে ফেলুন</button></div><div id="result"></div>`;break;
+case'timer':body=`<div class="stats"><div class="stat"><small>স্টপওয়াচ</small><strong id="watch">00:00.0</strong></div><div class="stat"><small>টাইমার</small><strong id="countdown">00:00</strong></div></div><div class="actions"><button class="btn primary" onclick="startWatch()">Start</button><button class="btn" onclick="stopWatch()">Stop</button><button class="btn" onclick="resetWatch()">Reset</button></div><hr style="border:0;border-top:1px solid var(--line);margin:18px 0"><div class="fields">${field('মিনিট','minutes')}${field('সেকেন্ড','seconds')}</div><div class="actions"><button class="btn primary" onclick="startTimer()">টাইমার চালু</button><button class="btn" onclick="stopTimer()">বন্ধ</button></div><div id="result"></div>`;break;
+case'word':body=`<div class="field"><label>লেখা পেস্ট করুন</label><textarea id="textInput" oninput="countWords()" placeholder="এখানে লিখুন..."></textarea></div><div class="stats"><div class="stat"><small>শব্দ</small><strong id="words">0</strong></div><div class="stat"><small>অক্ষর</small><strong id="chars">0</strong></div><div class="stat"><small>বাক্য</small><strong id="sentences">0</strong></div></div>`;break;
+case'case':body=`<div class="field"><label>আপনার Text</label><textarea id="caseInput" placeholder="এখানে লিখুন..."></textarea></div><div class="actions"><button class="btn primary" onclick="convertCase('upper')">UPPERCASE</button><button class="btn" onclick="convertCase('lower')">lowercase</button><button class="btn" onclick="convertCase('title')">Title Case</button><button class="btn" onclick="copyOutput()">Copy</button></div><textarea id="caseOutput" placeholder="ফলাফল..." readonly></textarea>`;break;
+case'password':body=`<div class="fields">${field('দৈর্ঘ্য (৮–৬৪)','passLength')}</div><div class="actions"><button class="btn primary" onclick="makePassword()">পাসওয়ার্ড তৈরি</button><button class="btn" onclick="copyPassword()">Copy</button></div><input id="passwordOutput" readonly placeholder="আপনার Password এখানে আসবে"><p class="muted">পাসওয়ার্ড আপনার ডিভাইসেই তৈরি হয়। গুরুত্বপূর্ণ অ্যাকাউন্টে unique password ব্যবহার করুন।</p>`;break;
+case'unit':body=`<div class="fields"><div class="field"><label>রূপান্তরের ধরন</label><select id="unitType" onchange="updateUnitOptions()"><option value="length">দৈর্ঘ্য</option><option value="weight">ওজন</option><option value="temp">তাপমাত্রা</option></select></div>${field('পরিমাণ','unitValue')}<div class="field"><label>From</label><select id="unitFrom"></select></div><div class="field"><label>To</label><select id="unitTo"></select></div></div>${action('রূপান্তর করুন')}<div id="result"></div>`;break;
+case'date':body=`<div class="fields">${field('শুরুর তারিখ','date1','date')}${field('শেষের তারিখ','date2','date')}</div>${action('দিনের ব্যবধান বের করুন')}<div id="result"></div>`;break;
+}
+$('#panelBody').innerHTML=body;$('#workspace').scrollIntoView({behavior:'smooth',block:'start'});if(id==='budget')renderBudget();if(id==='todo')renderTasks();if(id==='unit')updateUnitOptions();if(id==='password')$('#passLength').value=16;
+}
+function showResult(s){$('#result').innerHTML=`<div class="result">${esc(s)}</div>`}
+function n(id){return Number($('#'+id).value)}
+function runTool(){let id=tools.find(t=>t.name===$('#panelTitle').textContent.slice(2))?.id; // fallback below uses active title
+if(!id)id=window.activeTool;
+try{
+let r='';
+switch(id){
+case'calculator':{let x=$('#expression').value.trim();if(!/^[0-9+\-*/().%\s]+$/.test(x)||!x)throw Error('সঠিক গাণিতিক expression লিখুন');let v=Function('"use strict";return ('+x+')')();if(!Number.isFinite(v))throw Error('হিসাব করা যায়নি');r='ফলাফল: '+v;break}
+case'age':{let d=new Date($('#birth').value),now=new Date();if(!$('#birth').value||d>now)throw Error('সঠিক জন্মতারিখ দিন');let y=now.getFullYear()-d.getFullYear(),m=now.getMonth()-d.getMonth(),day=now.getDate()-d.getDate();if(day<0){m--;day+=new Date(now.getFullYear(),now.getMonth(),0).getDate()}if(m<0){y--;m+=12}r=`আপনার বয়স: ${y} বছর, ${m} মাস, ${day} দিন`;break}
+case'bmi':{let w=n('weight'),h=n('height')/100;if(w<=0||h<=0)throw Error('সঠিক ওজন ও উচ্চতা দিন');let v=w/(h*h);r=`আপনার BMI: ${v.toFixed(1)} · ${v<18.5?'কম ওজন':v<25?'স্বাভাবিক সীমা':v<30?'অতিরিক্ত ওজন':'স্থূলতার সীমা'}`;break}
+case'percentage':{let a=n('part'),b=n('whole');if(!Number.isFinite(a)||b<=0)throw Error('সঠিক নম্বর দিন');r=`শতকরা: ${(a/b*100).toFixed(2)}%`;break}
+case'discount':{let p=n('price'),d=n('rate');if(p<0||d<0||d>100)throw Error('সঠিক দাম ও ০–১০০% ছাড় দিন');r=`ছাড়: ৳${(p*d/100).toFixed(2)}\nচূড়ান্ত দাম: ৳${(p*(1-d/100)).toFixed(2)}`;break}
+case'loan':{let p=n('principal'),annual=n('interest'),months=n('years')*12;if(p<=0||months<=0||annual<0)throw Error('সঠিক তথ্য দিন');let rate=annual/1200,emi=rate? p*rate*Math.pow(1+rate,months)/(Math.pow(1+rate,months)-1):p/months;r=`মাসিক কিস্তি: ৳${emi.toFixed(2)}\nমোট পরিশোধ: ৳${(emi*months).toFixed(2)}\nমোট সুদ: ৳${(emi*months-p).toFixed(2)}`;break}
+case'date':{let a=new Date($('#date1').value),b=new Date($('#date2').value);if(isNaN(a)||isNaN(b))throw Error('দুটি তারিখ নির্বাচন করুন');r=`দিনের ব্যবধান: ${Math.abs(Math.round((b-a)/86400000))} দিন`;break}
+case'unit':{let v=n('unitValue'),type=$('#unitType').value,f=$('#unitFrom').value,t=$('#unitTo').value;if(!Number.isFinite(v))throw Error('পরিমাণ লিখুন');let maps={length:{mm:.001,cm:.01,m:1,km:1000,in:.0254,ft:.3048},weight:{mg:.000001,g:.001,kg:1,ton:1000,lb:.453592},temp:{}};let out;if(type==='temp'){let c=f==='C'?v:f==='F'?(v-32)*5/9:v-273.15;out=t==='C'?c:t==='F'?c*9/5+32:c+273.15}else out=v*maps[type][f]/maps[type][t];r=`ফলাফল: ${out.toFixed(4)} ${t}`;break}
+}showResult(r)}catch(e){showResult(e.message||'ত্রুটি হয়েছে')}}
+function addTransaction(){let desc=$('#memo').value.trim(),amount=n('amount'),kind=$('#kind').value;if(!desc||amount<=0)return alert('বিবরণ ও সঠিক পরিমাণ দিন');let a=load('transactions',[]);a.push({desc,amount,kind,id:Date.now()});save('transactions',a);$('#memo').value='';$('#amount').value='';renderBudget()}
+function renderBudget(){let a=load('transactions',[]),inc=a.filter(x=>x.kind==='income').reduce((s,x)=>s+x.amount,0),exp=a.filter(x=>x.kind==='expense').reduce((s,x)=>s+x.amount,0);$('#incomeTotal').textContent='৳'+inc.toFixed(2);$('#expenseTotal').textContent='৳'+exp.toFixed(2);$('#balance').textContent='৳'+(inc-exp).toFixed(2);$('#transactions').innerHTML=a.slice().reverse().map(x=>`<div class="listitem"><span class="itemtext">${esc(x.desc)} <small class="muted">· ${x.kind==='income'?'আয়':'খরচ'}</small></span><b>৳${x.amount.toFixed(2)}</b><button class="iconbtn danger" onclick="deleteTransaction(${x.id})">✕</button></div>`).join('')||'<p class="muted">এখনো কোনো লেনদেন যোগ করা হয়নি।</p>'}
+function deleteTransaction(id){save('transactions',load('transactions',[]).filter(x=>x.id!==id));renderBudget()}
+function addTask(){let v=$('#task').value.trim();if(!v)return;let a=load('tasks',[]);a.push({id:Date.now(),text:v,done:false});save('tasks',a);$('#task').value='';renderTasks()}
+function renderTasks(){let a=load('tasks',[]);$('#tasks').innerHTML=a.map(x=>`<div class="listitem ${x.done?'done':''}"><div class="itemleft"><input type="checkbox" style="width:auto" ${x.done?'checked':''} onchange="toggleTask(${x.id})"><span class="itemtext">${esc(x.text)}</span></div><button class="iconbtn danger" onclick="deleteTask(${x.id})">✕</button></div>`).join('')||'<p class="muted">কোনো কাজ নেই। নতুন কাজ যোগ করুন।</p>'}
+function toggleTask(id){let a=load('tasks',[]);a=a.map(x=>x.id===id?{...x,done:!x.done}:x);save('tasks',a);renderTasks()}
+function deleteTask(id){save('tasks',load('tasks',[]).filter(x=>x.id!==id));renderTasks()}
+function saveNote(){save('notes',$('#noteText').value);showResult('নোট সংরক্ষণ হয়েছে।')}
+function clearNote(){if(confirm('নোট মুছে ফেলবেন?')){$('#noteText').value='';save('notes','');showResult('নোট মুছে ফেলা হয়েছে।')}}
+function countWords(){let s=$('#textInput').value.trim();$('#words').textContent=s?s.split(/\s+/).length:0;$('#chars').textContent=$('#textInput').value.length;$('#sentences').textContent=(s.match(/[.!?।]+/g)||[]).length}
+function convertCase(t){let s=$('#caseInput').value;$('#caseOutput').value=t==='upper'?s.toUpperCase():t==='lower'?s.toLowerCase():s.toLowerCase().replace(/\b\w/g,c=>c.toUpperCase())}
+function copyOutput(){navigator.clipboard?.writeText($('#caseOutput').value).then(()=>alert('কপি হয়েছে')).catch(()=>alert('কপি করা যায়নি'))}
+function makePassword(){let len=Math.max(8,Math.min(64,Number($('#passLength').value)||16)),chars='ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz23456789!@#$%&*_-';let arr=new Uint32Array(len);crypto.getRandomValues(arr);$('#passwordOutput').value=Array.from(arr,x=>chars[x%chars.length]).join('')}
+function copyPassword(){let s=$('#passwordOutput').value;if(s)navigator.clipboard?.writeText(s).then(()=>alert('কপি হয়েছে'))}
+function updateUnitOptions(){let type=$('#unitType').value,opts={length:[['mm','মিলিমিটার'],['cm','সেন্টিমিটার'],['m','মিটার'],['km','কিলোমিটার'],['in','ইঞ্চি'],['ft','ফুট']],weight:[['mg','মিলিগ্রাম'],['g','গ্রাম'],['kg','কেজি'],['ton','টন'],['lb','পাউন্ড']],temp:[['C','Celsius'],['F','Fahrenheit'],['K','Kelvin']]}[type];['unitFrom','unitTo'].forEach((id,i)=>$('#'+id).innerHTML=opts.map(o=>`<option value="${o[0]}">${o[1]}</option>`).join(''));if(type==='length')$('#unitTo').value='cm';if(type==='weight')$('#unitTo').value='kg';if(type==='temp')$('#unitTo').value='F'}
+let watchStart=0,watchElapsed=0,watchInt=null,timerInt=null,timerLeft=0;
+function fmt(ms){let s=ms/1000;return String(Math.floor(s/60)).padStart(2,'0')+':'+String(Math.floor(s%60)).padStart(2,'0')}
+function startWatch(){if(watchInt)return;watchStart=Date.now()-watchElapsed;watchInt=setInterval(()=>{watchElapsed=Date.now()-watchStart;$('#watch').textContent=fmt(watchElapsed)+'.'+Math.floor(watchElapsed%1000/100)},100)}
+function stopWatch(){clearInterval(watchInt);watchInt=null}
+function resetWatch(){stopWatch();watchElapsed=0;$('#watch').textContent='00:00.0'}
+function startTimer(){stopTimer();timerLeft=Math.max(0,(Number($('#minutes').value)||0)*60+(Number($('#seconds').value)||0));if(!timerLeft)return alert('সময় লিখুন');$('#countdown').textContent=fmt(timerLeft*1000);timerInt=setInterval(()=>{timerLeft--;$('#countdown').textContent=fmt(timerLeft*1000);if(timerLeft<=0){stopTimer();alert('সময় শেষ!')}},1000)}
+function stopTimer(){clearInterval(timerInt);timerInt=null}
+window.activeTool='';const oldOpen=openTool;openTool=function(id){window.activeTool=id;oldOpen(id)};
+render();
+</script>
+</body></html>
